@@ -1,0 +1,30 @@
+pagdiff:
+  sampling_props:
+    affi: 12
+    logp: 1.0
+    qed: 1.0
+    sa: 1.0
+    tpsa: 100
+  train:
+    batch_size: 4
+    hid_e_dim: 64
+    hid_n_dim: 256
+    in_e_dim: 5
+    in_n_dim: 24
+    knn: 32
+    lr: 0.0001
+    num_gaussians: 16
+    num_timesteps: 1000
+    pock_n_in_dim: 26
+    prop_dim: 5
+    time_dim: 10
+molgeo:
+  batch_size: 128
+  heads: 2
+  hid_e_dim: 16
+  hid_n_dim: 64
+  in_e_dim: 5
+  in_n_dim: 23
+  layers: 3
+  lr: 0.001
+  num_gaussians: 10
